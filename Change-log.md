@@ -467,3 +467,74 @@ https://github.com/DW-UX/DistantWorldsExpanded/releases/tag/2.1.0.7-beta
 Possible fix for edge case bug on ship leaving fleet
 
 https://github.com/DW-UX/DistantWorldsExpanded/releases/tag/2.1.0.8-beta
+
+# [08.01.2026]
+
+## Version 2.1.0.9-beta
+
+Fix for wrong warning message for Extractor count in mods that haven't updated Value2 to indicate maximum mining amount
+
+https://github.com/DW-UX/DistantWorldsExpanded/releases/tag/2.1.0.9-beta
+
+## Version 2.1.0.9.1-beta
+
+Fix for wrong warning message for Extractor count in mods that haven't updated Value2 to indicate maximum mining amount
+
+https://github.com/DW-UX/DistantWorldsExpanded/releases/tag/2.1.0.9.1-beta
+
+# [11.01.2026]
+
+## Version 2.1.1.1-beta
+
+MessageBox on wrong target for fighter\bomber hotkeys
+Give to Private Sector option
+Attempt to bug fix
+
+https://github.com/DW-UX/DistantWorldsExpanded/releases/tag/2.1.1.1-beta
+
+# [13.01.2026]
+
+## Version 2.1.1.2-beta
+
+Bug fix for multi threading error during resort build or rare processing moment
+
+https://github.com/DW-UX/DistantWorldsExpanded/releases/tag/2.1.1.1-beta
+
+# [31.01.2026]
+
+## Version 2.2.1.1-alpha
+
+Shakturi and Guardians now use max tech, like unmodded vanilla.
+Super pirates use current top tech lvl + increment every time they are destroyed.
+
+Added new race types - Bonus Adaptation, this race types will increase or decrease current race bonuses depending on what races they have as population in their empire.
+To change race type add "RaceType;1" to race txt file.
+
+https://github.com/DW-UX/DistantWorldsExpanded/releases/tag/2.2.1.1-alpha
+
+# [04.02.2026]
+
+## Version 2.2.1.2-alpha
+
+Diplomacy Academy facility
+New race type(Adaptation to empire pop bonus)
+Super pirates use current top researched across galaxe excluding Shakturi\Guadrians
+Shakturi\Guardians use max tech lvl
+
+https://github.com/DW-UX/DistantWorldsExpanded/releases/tag/2.2.1.2-alpha
+
+# [05.02.2026]
+
+## Version 2.2.1.3-alpha
+
+Super pirates start with strength of current top pirate empire
+
+https://github.com/DW-UX/DistantWorldsExpanded/releases/tag/2.2.1.3-alpha
+
+# [15.03.2026]
+
+## Version 2.2.1.4
+
+BugFix for fleet formation cropped in Empire Policy screen
+
+https://github.com/DW-UX/DistantWorldsExpanded/releases/tag/2.2.1.4
